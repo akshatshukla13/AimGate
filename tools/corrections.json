@@ -1,0 +1,371 @@
+{
+ "algorithms:1.2.1": {
+  "replace": [
+   [
+    "question",
+    "it is required to partition them in to $|$    $|$\n$|$    $|$\ntwo parts $A$ and $B$ such that, $\\sum\\limits_{i\\in A}a_{i} -\\sum\\limits_{i\\in B}a_{i}$ is minimised\n$|$    $|$\n$|$    $|$",
+    "it is required to partition them in to two parts $A$ and $B$ such that, $\\left|\\sum\\limits_{i\\in A}a_{i} -\\sum\\limits_{i\\in B}a_{i}\\right|$ is minimised"
+   ]
+  ]
+ },
+ "algorithms:1.17.4": {
+  "options": {
+   "A": "a path from $s$ to $t$ in the minimum weighted spanning tree",
+   "B": "a weighted shortest path from $s$ to $t$",
+   "C": "an Euler walk from $s$ to $t$",
+   "D": "a Hamiltonian path from $s$ to $t$"
+  },
+  "replace": [
+   [
+    "question",
+    "\n\nA. a path from $s$ to $t$ in the minimum weighted spanning treeB. a weighted shortest path from $s$ to $t$\nC. an Euler walk from $s$ to $t$    D. a Hamiltonian path from $s$ to $t$",
+    ""
+   ]
+  ],
+  "type": "mcq"
+ },
+ "algorithms:1.35.30": {
+  "set": {
+   "B": "If $f(n)$ is $\\dfrac{n}{\\text{log}_{2} (n)}$, then $T(n)$ is $\\Theta (\\text{log}_{2} (n))$",
+   "C": "If $f(n)$ is $O(n^{\\text{log}_{b} (a)-\\epsilon})$ for some $\\epsilon >0$, then $T(n)$ is $\\Theta (n^{\\text{log}_{b} (a)} )$"
+  }
+ },
+ "co-architecture:1.5.7": {
+  "set": {
+   "question": "A computer system has a three-level memory hierarchy, with access time and hit ratios as shown below:\n\nLevel 1 (Cache memory), Access time = $50nsec/byte$\n\n| Size | Hit ratio |\n| --- | --- |\n| $8M$ bytes | 0.80 |\n| $16M$ bytes | 0.90 |\n| $64M$ bytes | 0.95 |\n\nLevel 2 (Main memory), Access time = $200nsec/byte$\n\n| Size | Hit ratio |\n| --- | --- |\n| $4M$ bytes | 0.98 |\n| $16M$ bytes | 0.99 |\n| $64M$ bytes | 0.995 |\n\nLevel 3, Access time = $5\\mu sec/byte$\n\n| Size | Hit ratio |\n| --- | --- |\n| $260M$ bytes | 1.0 |\n\nA. What should be the minimum sizes of level 1 and 2 memories to achieve an average access time of less than $100nsec$?\nB. What is the average access time achieved using the chosen sizes of level 1 and level 2 memories?"
+  }
+ },
+ "databases:3.25.26": {
+  "set": {
+   "question": "Consider the following two transactions: $T1$ and $T2$.\n\n| $T1$ | $T2$ |\n| --- | --- |\n| read (A); | read (B); |\n| read (B); | read (A); |\n| If $A=0$ then $B\\leftarrow B+1;$ | If $B\\neq 0$ then $A\\leftarrow A-1;$ |\n| write (B); | write (A); |\n\nWhich of the following schemes, using shared and exclusive locks, satisfy the requirements for strict two phase locking for the above transactions?",
+   "A": "| $S1$ | $S2$ |\n| --- | --- |\n| lock S(A); | lock S(B); |\n| read (A); | read (B); |\n| lock S(B); | lock S(A); |\n| read (B); | read (A); |\n| If $A=0$ | If $B\\neq 0$ |\n| then $B\\leftarrow B+1;$ | then $A\\leftarrow A-1;$ |\n| write (B); | write (A); |\n| commit; | commit; |\n| unlock (A); | unlock (B); |\n| unlock (B); | unlock (A); |",
+   "B": "| $S1$ | $S2$ |\n| --- | --- |\n| lock X(A); | lock X(B); |\n| read (A); | read (B); |\n| lock X(B); | lock X(A); |\n| read (B); | read (A); |\n| If $A=0$ | If $B\\neq 0$ |\n| then $B\\leftarrow B+1;$ | then $A\\leftarrow A-1;$ |\n| write (B); | write (A); |\n| unlock (A); | unlock (A); |\n| commit; | commit; |\n| unlock (B); | unlock (A); |",
+   "C": "| $S1$ | $S2$ |\n| --- | --- |\n| lock S(A); | lock S(B); |\n| read (A); | read (B); |\n| lock X(B); | lock X(A); |\n| read (B); | read (A); |\n| If $A=0$ | If $B\\neq 0$ |\n| then $B\\leftarrow B+1;$ | then $A\\leftarrow A-1;$ |\n| write (B); | write (A); |\n| unlock (A); | unlock (B); |\n| commit; | commit; |\n| unlock (B); | unlock (A); |",
+   "D": "| $S1$ | $S2$ |\n| --- | --- |\n| lock S(A); | lock S(B); |\n| read (A); | read (B); |\n| lock X(B); | lock X(A); |\n| read (B); | read (A); |\n| If $A=0$ | If $B\\neq 0$ |\n| then $B\\leftarrow B+1;$ | then $A\\leftarrow A-1;$ |\n| write (B); | write (A); |\n| unlock (A); | unlock (A); |\n| unlock (B); | unlock (A); |\n| commit; | commit; |"
+  }
+ },
+ "digital-logic:4.13.12": {
+  "set": {
+   "A": "$T_{1}=Q_{1}Q_{0},\\quad T_{0}=\\overline{Q_{1}}\\,\\overline{Q_{0}}$",
+   "B": "$T_{1}=\\overline{Q_{1}}Q_{0},\\quad T_{0}=\\overline{Q_{1}}+\\overline{Q_{0}}$",
+   "C": "$T_{1}=Q_{1}+Q_{0},\\quad T_{0}=\\overline{Q_{1}}\\,\\overline{Q_{0}}$",
+   "D": "$T_{1}=\\overline{Q_{1}}Q_{0},\\quad T_{0}=Q_{1}+Q_{0}$"
+  }
+ },
+ "discrete-mathematics-combinatory:1.8.3": {
+  "set": {
+   "question": "Let $P=\\sum\\limits_{i\\ \\text{odd}}^{1\\leq i\\leq 2k}i$ and $Q=\\sum\\limits_{i\\ \\text{even}}^{1\\leq i\\leq 2k}i$, where $k$ is a positive integer. Then"
+  }
+ },
+ "discrete-mathematics-graph-theory:2.1.2": {
+  "set": {
+   "A": "$^{\\left(\\frac{n^{2}-n}{2}\\right)}C_{\\left(\\frac{n^{2}-3n}{2}\\right)}$",
+   "B": "$\\sum\\limits_{k=0}^{\\left(\\frac{n^{2}-3n}{2}\\right)}\\ ^{(n^{2}-n)}C_{k}$",
+   "C": "$^{\\left(\\frac{n^{2}-n}{2}\\right)}C_{n}$",
+   "D": "$\\sum\\limits_{k=0}^{n}\\ ^{\\left(\\frac{n^{2}-n}{2}\\right)}C_{k}$"
+  }
+ },
+ "discrete-mathematics-set-theory-algebra:4.1.8": {
+  "replace": [
+   [
+    "question",
+    "\\max\\limits_{y}(x,y)",
+    "\\max (x,y)"
+   ],
+   [
+    "question",
+    "III. $f(x,y)=x$",
+    "III. $f(x,y)=x^{y}$"
+   ]
+  ]
+ },
+ "engineering-mathematics-calculus:5.1.10": {
+  "replace": [
+   [
+    "question",
+    "\\text{if}\\ x & lt-2 \\\\",
+    "\\text{if}\\ x<-2 & \\\\"
+   ]
+  ]
+ },
+ "engineering-mathematics-calculus:5.3.3": {
+  "set": {
+   "question": "Let the function\n\n$f(\\theta )=\\begin{vmatrix}\\sin\\theta & \\cos\\theta & \\tan\\theta \\\\ \\sin(\\frac{\\pi}{6}) & \\cos(\\frac{\\pi}{6}) & \\tan(\\frac{\\pi}{6}) \\\\ \\sin(\\frac{\\pi}{3}) & \\cos(\\frac{\\pi}{3}) & \\tan(\\frac{\\pi}{3})\\end{vmatrix}$\n\nwhere $\\theta \\in \\left[ \\frac{\\pi}{6},\\frac{\\pi}{3} \\right]$ and $f' (\\theta )$ denote the derivative of $f$ with respect to $\\theta$. Which of the following statements is/are TRUE?\n\nI. There exists $\\theta \\in (\\frac{\\pi}{6},\\frac{\\pi}{3})$ such that $f' (\\theta )=0$\nII. There exists $\\theta \\in (\\frac{\\pi}{6},\\frac{\\pi}{3})$ such that $f' (\\theta )\\neq 0$"
+  }
+ },
+ "engineering-mathematics-calculus:5.4.5": {
+  "replace": [
+   [
+    "question",
+    "{\\displaystyle\\int_{0}^{\\pi /}}^{2}",
+    "\\displaystyle\\int_{0}^{\\pi /2}"
+   ]
+  ]
+ },
+ "engineering-mathematics-linear-algebra:6.2.3": {
+  "set": {
+   "question": "Which one of the following does NOT equal\n\n$\\begin{vmatrix}1 & x & x^{2} \\\\ 1 & y & y^{2} \\\\ 1 & z & z^{2}\\end{vmatrix}$ ?",
+   "A": "$\\begin{vmatrix}1 & x(x+1) & x+1 \\\\ 1 & y(y+1) & y+1 \\\\ 1 & z(z+1) & z+1\\end{vmatrix}$",
+   "B": "$\\begin{vmatrix}1 & x+1 & x^{2}+1 \\\\ 1 & y+1 & y^{2}+1 \\\\ 1 & z+1 & z^{2}+1\\end{vmatrix}$",
+   "C": "$\\begin{vmatrix}0 & x-y & x^{2}-y^{2} \\\\ 0 & y-z & y^{2}-z^{2} \\\\ 1 & z & z^{2}\\end{vmatrix}$",
+   "D": "$\\begin{vmatrix}2 & x+y & x^{2}+y^{2} \\\\ 2 & y+z & y^{2}+z^{2} \\\\ 1 & z & z^{2}\\end{vmatrix}$"
+  }
+ },
+ "engineering-mathematics-linear-algebra:6.6.9": {
+  "set": {
+   "question": "Consider the following determinant $\\Delta =\\begin{vmatrix}1 & a & bc \\\\ 1 & b & ca \\\\ 1 & c & ab\\end{vmatrix}$\n\nWhich of the following is a factor of $\\Delta$?"
+  }
+ },
+ "engineering-mathematics-linear-algebra:6.11.1": {
+  "replace": [
+   [
+    "A",
+    "& ",
+    ""
+   ],
+   [
+    "B",
+    "& ",
+    ""
+   ],
+   [
+    "C",
+    "& ",
+    ""
+   ],
+   [
+    "D",
+    "& ",
+    ""
+   ]
+  ],
+  "exam": {
+   "name": "GATE Statistics",
+   "year": 2023,
+   "set": null,
+   "question": "13"
+  }
+ },
+ "engineering-mathematics-probability:7.8.10": {
+  "set": {
+   "question": "Let $X$ be a random variable which takes values in the set $\\{1,2,3,4,5,6,7,8\\}$. Further, $\\text{Pr}(X=1)=\\text{Pr}(X=2)=\\text{Pr}(X=5)=\\text{Pr}(X=7)=\\frac{1}{6}$ and $\\text{Pr}(X=3)=\\text{Pr}(X=4)=\\text{Pr}(X=6)=\\text{Pr}(X=8)=\\frac{1}{12}$.\n\nThe expected value of $X$, denoted by $E[X]$, is equal to $\\_\\_\\_\\_$. (rounded off to two decimal places)"
+  }
+ },
+ "engineering-mathematics-probability:7.16.4": {
+  "replace": [
+   [
+    "question",
+    "\\dfrac{1}{Y^{2}}\\text{for}",
+    "\\dfrac{1}{2}\\ \\text{for}"
+   ],
+   [
+    "question",
+    "$Pr[\\quad =0\\mid",
+    "$Pr[Y=0\\mid"
+   ]
+  ]
+ },
+ "general-aptitude-quantitative-aptitude:9.37.1": {
+  "set": {
+   "question": "If $\\left( z+\\dfrac{1}{z} \\right)^{2}=98$, compute $\\left( z^{2} +\\dfrac{1}{z^{2}} \\right)$."
+  }
+ },
+ "general-aptitude-verbal-aptitude:11.6.1": {
+  "set": {
+   "question": "$\\underset{\\text{I}}{\\underline{\\text{While trying to collect}}}$ an envelope $\\underset{\\text{II}}{\\underline{\\text{from under the table,}}}$ $\\underset{\\text{III}}{\\underline{\\text{Mr. X fell down}}}$ and $\\underset{\\text{IV}}{\\underline{\\text{was losing consciousness.}}}$\n\nWhich one of the above underlined parts of the sentence is NOT appropriate?"
+  }
+ },
+ "general-aptitude-verbal-aptitude:11.6.5": {
+  "set": {
+   "question": "$\\underset{\\text{I}}{\\underline{\\text{The professor}}}$ $\\underset{\\text{II}}{\\underline{\\text{ordered to}}}$ $\\underset{\\text{III}}{\\underline{\\text{the students to go}}}$ $\\underset{\\text{IV}}{\\underline{\\text{out of the class.}}}$\n\nWhich of the above underlined parts of the sentence is grammatically incorrect?"
+  }
+ },
+ "general-aptitude-verbal-aptitude:11.6.4": {
+  "show_original": true
+ },
+ "programming-and-ds-data-structures:3.5.9": {
+  "replace": [
+   [
+    "question",
+    "\\text{min}\\left( \\text{nuinmlebfetr-soufbletraefe-noofd}x\\text{es}\\quad ,\\quad \\text{ninumrigbhetr-osufbletarfe-enoofd}x\\text{es} \\right)",
+    "\\text{min}\\left( \\begin{gathered}\\text{number of leaf-nodes} \\\\ \\text{in left-subtree of}\\ x\\end{gathered}\\ ,\\ \\begin{gathered}\\text{number of leaf-nodes} \\\\ \\text{in right-subtree of}\\ x\\end{gathered} \\right)"
+   ]
+  ]
+ },
+ "programming-programming-in-c:5.2.9": {
+  "replace": [
+   [
+    "question",
+    "\n\n1    2    3",
+    ""
+   ]
+  ],
+  "set": {
+   "A": "1 2 3\n10 11 12\n19 20 21",
+   "B": "1 4 7\n10 13 16\n19 22 25",
+   "C": "1 2 3\n4 5 6\n7 8 9",
+   "D": "1 2 3\n13 14 15\n25 26 27"
+  }
+ },
+ "programming-programming-in-c:5.16.4": {
+  "replace": [
+   [
+    "D",
+    "$V\\ W$ $U\\ V$",
+    "$V\\ W$\n$U\\ V$"
+   ]
+  ]
+ },
+ "theory-of-computation:6.3.11": {
+  "replace": [
+   [
+    "question",
+    "\\{0_{*} ,1\\}^{*}",
+    "\\{0,1\\}^{*}"
+   ],
+   [
+    "question",
+    "$L_{3} =\\{ww\\mid w\\in \\{0,1\\}\\}$",
+    "$L_{3} =\\{ww\\mid w\\in \\{0,1\\}^{*}\\}$"
+   ]
+  ]
+ },
+ "theory-of-computation:6.3.34": {
+  "set": {
+   "question": "Consider the following grammars. Names representing terminals have been specified in capital letters.\n\n$G1:\\quad \\text{stmnt}\\rightarrow \\text{WHILE (expr) stmnt}$\n(The PDF cuts the grammars off here. Open the question on GateOverflow to see them in full.)\n\nWhich one of the following statements is true?"
+  },
+  "show_original": true
+ },
+ "general-aptitude-quantitative-aptitude:9.11.1": {
+  "replace": [
+   [
+    "question",
+    "\n\n2",
+    ""
+   ]
+  ],
+  "set": {
+   "B": "$\\pi d^{2}$"
+  }
+ },
+ "engineering-mathematics-probability:7.10.5": {
+  "replace": [
+   [
+    "question",
+    "$p\\hat{}=",
+    "$\\hat{p}="
+   ]
+  ],
+  "set": {
+   "A": "$E[\\hat{p}]=p$",
+   "B": "$E[\\hat{p}]=\\dfrac{p}{n}$",
+   "C": "As $n$ increases, variance of $\\hat{p}$ decreases",
+   "D": "Variance of $\\hat{p}$ does not depend on $n$"
+  }
+ },
+ "theory-of-computation:6.7.24": {
+  "replace": [
+   [
+    "question",
+    "\\delta \\hat{}$ denote",
+    "\\hat{\\delta}$ denote"
+   ],
+   [
+    "question",
+    "$\\$$\n\n",
+    ""
+   ],
+   [
+    "question",
+    "$\\to \\$q_{0}$",
+    "$\\to q_{0}$"
+   ],
+   [
+    "question",
+    "$\\delta \\hat{}(q",
+    "$\\hat{\\delta}(q"
+   ]
+  ]
+ },
+ "theory-of-computation:6.7.27": {
+  "replace": [
+   [
+    "question",
+    "\n\n$t=s+b$    $t=b$",
+    ""
+   ]
+  ],
+  "set": {
+   "A": "$t=s+b$\n$y=sb$",
+   "B": "$t=b$\n$y=sb$",
+   "C": "$t=b$\n$y=s\\overline{b}$",
+   "D": "$t=s+b$\n$y=s\\overline{b}$"
+  }
+ },
+ "theory-of-computation:6.7.17": {
+  "show_original": true
+ },
+ "algorithms:1.11.1": {
+  "topic": "Master Theorem",
+  "exam": {
+   "name": "GATE CS Practice",
+   "year": null,
+   "set": null,
+   "question": null
+  }
+ },
+ "databases:3.25.1": {
+  "exam": {
+   "name": "GATE CS Practice",
+   "year": null,
+   "set": null,
+   "question": null
+  }
+ },
+ "engineering-mathematics-calculus:5.1.11": {
+  "exam": {
+   "name": "GATE ME",
+   "year": 2010,
+   "set": null,
+   "question": null
+  }
+ },
+ "engineering-mathematics-linear-algebra:6.11.2": {
+  "exam": {
+   "name": "GATE Statistics",
+   "year": 2021,
+   "set": null,
+   "question": "13"
+  }
+ },
+ "general-aptitude-quantitative-aptitude:9.1.1": {
+  "topic": "General"
+ },
+ "programming-programming-in-c:5.11.2": {
+  "type": "mcq",
+  "options": {
+   "A": "At most one activation record exists between the current activation record and the activation record for the main",
+   "B": "The number of activation records between the current activation record and the activation records from the main depends on the actual function calling sequence.",
+   "C": "The visibility of global variables depends on the actual function calling sequence",
+   "D": "Recursion requires the activation record for the recursive function to be saved in a different stack before the recursive function can be called."
+  },
+  "set": {
+   "question": "In the C language:"
+  }
+ },
+ "databases:3.21.35": {
+  "show_original": true
+ },
+ "operating-system:5.24.24": {
+  "show_original": true
+ },
+ "engineering-mathematics-calculus:5.1.1": {
+  "replace": [
+   [
+    "question",
+    "\\text{for}\\ 1 & ltx\\leq 2",
+    "\\text{for}\\ 1<x\\leq 2 &"
+   ]
+  ]
+ }
+}

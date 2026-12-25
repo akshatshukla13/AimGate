@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { color-scheme: dark; -webkit-text-size-adjust: 100%; }
+:root { --bottom-bar: 0px; }
+@media (max-width: 639px) {
+  :root { --bottom-bar: calc(3.5rem + 1px + env(safe-area-inset-bottom)); }
+  /* Phones zoom into smaller form fields when they get the focus. */
+  input, textarea, select { font-size: 16px !important; }
+  select { min-height: 2.75rem; }
+  .rich { font-size: 0.95rem; line-height: 1.7; }
+}
+body {
+  margin: 0;
+  background-color: #131313;
+  color: #e5e2e1;
+  font-family: 'Inter Variable', sans-serif;
+  min-height: 100vh;
+}
+:focus-visible { outline: 2px solid #5edf81; outline-offset: 2px; }
+.glow-primary { box-shadow: 0 0 20px rgba(94, 223, 129, 0.2); }
+
+.rich { line-height: 1.8; overflow-wrap: break-word; min-width: 0; }
+/* The padding leaves room for subscripts, which overflow-x would otherwise clip. */
+.rich .p { white-space: pre-wrap; margin: -3px 0 9px; padding: 3px 0 5px; overflow-x: auto; overflow-y: hidden; }
+.rich .p:last-child { margin-bottom: -3px; }
+.rich pre {
+  overflow-x: auto; margin: 0.75rem 0; padding: 1rem 1.2rem; border-radius: 0.75rem; line-height: 1.55;
+  background: rgba(0, 0, 0, 0.3); border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.rich pre code { color: #a0d995; font-family: Consolas, 'Courier New', monospace; font-size: 0.92em; }
+.rich .table-scroll { overflow-x: auto; margin: 0.9rem 0; }
+.rich table { border-collapse: collapse; background: rgba(255, 255, 255, 0.02); }
+.rich td { border: 1px solid rgba(255, 255, 255, 0.14); padding: 0.45rem 0.85rem; vertical-align: top; }
+.rich td .katex { white-space: nowrap; }
+.rich .katex { font-size: 1.06em; color: #f3f6f4; }
+.rich img {
+  display: block; max-width: 100%; max-height: 60vh; width: auto; height: auto; margin: 0.9rem 0;
+  padding: 0.6rem; background: #fff; border-radius: 0.75rem;
+}
+button .rich img { max-height: 15rem; margin: 0; }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #1c1b1b; }
+::-webkit-scrollbar-thumb { background: #3d4a3e; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #5edf81; }
+
+/* The tutor's answers */
+.answer { line-height: 1.7; overflow-wrap: break-word; min-width: 0; font-size: 0.95rem; }
+.answer > :first-child { margin-top: 0; }
+.answer > :last-child { margin-bottom: 0; }
+.answer p, .answer ul, .answer ol, .answer blockquote { margin: 0.7rem 0; }
+.answer ul { list-style: disc; padding-left: 1.4rem; }
+.answer ol { list-style: decimal; padding-left: 1.6rem; }
+.answer li { margin: 0.25rem 0; }
+.answer li::marker { color: #879486; }
+.answer h1, .answer h2, .answer h3, .answer h4 { font-family: 'Manrope Variable', sans-serif; font-weight: 700; margin: 1.3rem 0 0.5rem; line-height: 1.35; }
+.answer h1 { font-size: 1.25rem; } .answer h2 { font-size: 1.15rem; } .answer h3, .answer h4 { font-size: 1.03rem; }
+.answer a { color: #5edf81; text-decoration: underline; text-underline-offset: 3px; }
+.answer hr { border-color: rgba(255, 255, 255, 0.1); margin: 1.1rem 0; }
+.answer blockquote { border-left: 3px solid #3d4a3e; padding-left: 0.9rem; color: #bccaba; }
+.answer code { font-family: Consolas, 'Courier New', monospace; font-size: 0.9em; background: rgba(255, 255, 255, 0.08); padding: 0.1em 0.35em; border-radius: 0.3rem; }
+.answer pre { overflow-x: auto; margin: 0.8rem 0; padding: 0.9rem 1.1rem; border-radius: 0.75rem; line-height: 1.55; background: #0e0e0e; border: 1px solid rgba(255, 255, 255, 0.12); }
+.answer pre code { background: none; padding: 0; color: #a0d995; }
+.answer .maths { overflow-x: auto; overflow-y: hidden; padding: 0.2rem 0; }
+.answer .maths .katex-display { margin: 0.5rem 0; }
+.answer .table-scroll { overflow-x: auto; margin: 0.8rem 0; }
+.answer table { border-collapse: collapse; font-size: 0.92em; }
+.answer th, .answer td { border: 1px solid rgba(255, 255, 255, 0.14); padding: 0.4rem 0.75rem; text-align: left; vertical-align: top; }
+.answer th { background: rgba(255, 255, 255, 0.05); }
+@keyframes breathe { 50% { opacity: 0.35; } }
+.breathe { animation: breathe 1.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .breathe { animation: none; } }
+
+.human-check { position: fixed; left: 50%; bottom: calc(var(--bottom-bar) + 1rem); transform: translateX(-50%); z-index: 70; }
+.human-check.shown { box-sizing: content-box; width: 300px; padding: 0.8rem; border-radius: 1rem; background: #2a2a2a; border: 1px solid #3d4a3e; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6); }
+.human-check p { font-size: 0.85rem; margin: 0 0 0.6rem; text-align: center; }

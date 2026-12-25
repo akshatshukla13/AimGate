@@ -1,0 +1,20 @@
+# All questions and answers as plain files. Keep them off GitHub, or anyone can copy them.
+data/
+pdfs/
+reference/
+
+# Keys and passwords
+.env
+.env.*
+!.env.example
+
+node_modules/
+dist/
+__pycache__/
+unknown_glyphs.*
+*.log
+
+.vercel/
+.venv/
+.DS_Store
+Thumbs.db

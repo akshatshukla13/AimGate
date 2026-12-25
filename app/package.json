@@ -1,0 +1,12 @@
+{
+  "name": "aimgate",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "node scripts/dev.js",
+    "import": "npm run import --prefix backend --",
+    "readers": "npm run readers --prefix backend --",
+    "test": "npm test --prefix backend && npm test --prefix frontend"
+  }
+}
