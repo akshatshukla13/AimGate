@@ -72,6 +72,16 @@ When hosting: use https, keep MongoDB private with its own password, set `TRUST_
 with bot protection in front (Cloudflare's free plan has it), and never upload `AimGate/data`: it holds all
 questions and answers as plain files.
 
+## Host on Vercel
+
+`vercel.json` serves the built frontend and `api/index.js` answers `/api`, both on one address. In the Vercel project:
+
+1. Set the Root Directory to `app`.
+2. Add `MONGODB_URI` (a hosted database such as MongoDB Atlas), `TRUST_PROXY=1` and the keys you use from `backend/.env.example`.
+3. Load the questions from this computer: `npm run import`, with `MONGODB_URI` in `backend/.env` set to the same database.
+
+The burst limits are counted per running copy, so they are looser here than on one server. The daily limits are kept in the database.
+
 ## Speed
 
 The server answers from memory and notices a new import within about 10 seconds. The subject and question lists are
