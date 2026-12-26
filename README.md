@@ -12,6 +12,8 @@ questions rebuilt from PDFs, timed tests, and an AI tutor that drafts tests from
 - **Answers stay on the server** until a student checks one or hands in a test.
 - **Built with** React, Node.js (Express), MongoDB, Gemini and Python.
 
+Questions from official GATE papers, compiled by [GATE Overflow](https://gateoverflow.in).
+
 The demo uses a sample student account, the wait for the AI is sped up, and the voice is computer-generated. To run it yourself, see [app/README.md](app/README.md).
 
 ## Question data

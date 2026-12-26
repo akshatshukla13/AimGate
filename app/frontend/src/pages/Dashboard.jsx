@@ -61,6 +61,7 @@ export default function Dashboard() {
         <div className="mb-8">
           <h1 className="text-3xl font-bold font-headline mb-1">Welcome back!</h1>
           <p className="text-on-surface-variant">Continue your GATE preparation journey. {total.toLocaleString()} questions across {years.length} years.</p>
+          <p className="text-xs text-on-surface-variant mt-1">Questions from official GATE papers, compiled by <a href="https://gateoverflow.in" target="_blank" rel="noreferrer" className="text-primary hover:underline">GATE Overflow</a>.</p>
         </div>
         <Demo />
         <Today />
