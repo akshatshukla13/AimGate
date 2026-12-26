@@ -5,7 +5,7 @@ questions rebuilt from PDFs, timed tests, and an AI tutor that drafts tests from
 
 [![AimGate demo: solving a question, asking the tutor for a test, taking it and seeing the result](docs/demo.gif)](app/frontend/public/demo.mp4)
 
-**[Open the app](https://aimgate-blush.vercel.app)** · **[Watch the full demo](app/frontend/public/demo.mp4)** (1 min 23 s, with sound)
+**[Open the app](https://aim-gate.vercel.app)** · **[Watch the full demo](app/frontend/public/demo.mp4)** (1 min 23 s, with sound)
 
 - **PDFs to data:** a Python pipeline recovers the questions, formulas (as LaTeX), figures, tables and code.
 - **AI tutor:** Gemini reads the student's results and picks from real past questions. A test is added only when the student publishes it.
