@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { getSubjects, useLoad } from '../api.js';
-import Demo from '../components/Demo.jsx';
+import Demo, { DemoPlayer } from '../components/Demo.jsx';
 import Layout from '../components/Layout.jsx';
 import { buttonClass, Card, Icon, Waiting } from '../components/ui.jsx';
 import { useAccount } from '../account.js';
@@ -46,7 +46,7 @@ const Stat = ({ icon, value, label, color }) => (
 export default function Dashboard() {
   const subjects = useLoad(getSubjects, 'subjects');
   const { attempts, days } = useProgress();
-  if (!subjects.data) return <Layout title="Dashboard"><Waiting {...subjects} /></Layout>;
+  if (!subjects.data) return <Layout title="Dashboard"><DemoPlayer /><Waiting {...subjects} /></Layout>;
 
   const done = Object.values(attempts);
   const marked = done.filter((a) => a.correct !== null);
@@ -56,6 +56,7 @@ export default function Dashboard() {
 
   return (
     <Layout title="Dashboard">
+      <DemoPlayer />
       <div className="p-4 sm:p-6 max-w-7xl mx-auto">
         <div className="mb-8">
           <h1 className="text-3xl font-bold font-headline mb-1">Welcome back!</h1>
