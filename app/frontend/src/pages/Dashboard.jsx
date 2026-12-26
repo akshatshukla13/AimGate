@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { getSubjects, useLoad } from '../api.js';
+import Demo from '../components/Demo.jsx';
 import Layout from '../components/Layout.jsx';
 import { buttonClass, Card, Icon, Waiting } from '../components/ui.jsx';
 import { useAccount } from '../account.js';
@@ -60,6 +61,7 @@ export default function Dashboard() {
           <h1 className="text-3xl font-bold font-headline mb-1">Welcome back!</h1>
           <p className="text-on-surface-variant">Continue your GATE preparation journey. {total.toLocaleString()} questions across {years.length} years.</p>
         </div>
+        <Demo />
         <Today />
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           <div className="lg:col-span-2 space-y-6">

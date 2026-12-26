@@ -63,8 +63,8 @@ export function Waiting({ error, retry }) {
   );
 }
 
-/** Centred dialog; with `sheet` it slides up from the bottom edge on small screens. */
-export function Modal({ title, onClose, sheet, children }) {
+/** Centred dialog; with `sheet` it slides up from the bottom edge on small screens. `wide` is for video. */
+export function Modal({ title, onClose, sheet, wide, children }) {
   useEffect(() => {
     const onKey = (e) => { if (e.key === 'Escape') onClose(); };
     window.addEventListener('keydown', onKey);
@@ -72,7 +72,7 @@ export function Modal({ title, onClose, sheet, children }) {
   }, [onClose]);
   return (
     <div className={`fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex justify-center ${sheet ? 'items-end sm:items-center sm:p-4' : 'items-center p-4'}`} onClick={onClose}>
-      <div role="dialog" aria-modal="true" aria-label={title} onClick={(e) => e.stopPropagation()} className={`w-full max-w-lg overflow-auto bg-surface-container border border-outline-variant/20 p-5 ${sheet ? 'max-h-[85dvh] rounded-t-2xl sm:rounded-2xl' : 'max-h-full rounded-2xl'}`}>
+      <div role="dialog" aria-modal="true" aria-label={title} onClick={(e) => e.stopPropagation()} className={`w-full ${wide ? 'max-w-5xl' : 'max-w-lg'} overflow-auto bg-surface-container border border-outline-variant/20 p-5 ${sheet ? 'max-h-[85dvh] rounded-t-2xl sm:rounded-2xl' : 'max-h-full rounded-2xl'}`}>
         <div className="flex items-center justify-between mb-2">
           <h3 className="text-lg font-bold font-headline">{title}</h3>
           <button type="button" aria-label="Close" onClick={onClose} className="w-10 h-10 -mr-2 rounded-lg inline-flex items-center justify-center text-on-surface-variant hover:text-on-surface"><Icon name="close" className="text-xl" /></button>

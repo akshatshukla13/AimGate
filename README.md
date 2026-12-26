@@ -1,5 +1,21 @@
 # AimGate
 
+A practice app for GATE, India's entrance exam for master's degrees in engineering. It has 3,823 past computer science
+questions rebuilt from PDFs, timed tests, and an AI tutor that drafts tests from a student's weak topics.
+
+[![AimGate demo: solving a question, asking the tutor for a test, taking it and seeing the result](docs/demo.gif)](app/frontend/public/demo.mp4)
+
+**[Open the app](https://aimgate-blush.vercel.app)** · **[Watch the full demo](app/frontend/public/demo.mp4)** (1 min 23 s, with sound)
+
+- **PDFs to data:** a Python pipeline recovers the questions, formulas (as LaTeX), figures, tables and code.
+- **AI tutor:** Gemini reads the student's results and picks from real past questions. A test is added only when the student publishes it.
+- **Answers stay on the server** until a student checks one or hands in a test.
+- **Built with** React, Node.js (Express), MongoDB, Gemini and Python.
+
+The demo uses a sample student account, the wait for the AI is sped up, and the voice is computer-generated. To run it yourself, see [app/README.md](app/README.md).
+
+## Question data
+
 Turns the [GATE Overflow GATE CSE 2027 PDFs](https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2027)
 into JSON: questions, options, answers, figures, code, tables, tags and links.
 
